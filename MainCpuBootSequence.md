@@ -34,4 +34,4 @@ In this phase, the BIOS first attempts to boot a cartridge (at $400000) as descr
 * Reset the VDP registers to defaults
 * Reset the color at (Palette 0, Color 0) to black ($000)
 
-The main CPU then clears its inter-CPU communication registers and waits for the sub-CPU to do the same. It calls sub_1800(1, 4) - which I don't yet know the purpose of - and finally enters the main state-machine loop, beginning with STATE_21F4.
+The main CPU then clears its inter-CPU communication registers and waits for the sub-CPU to do the same. It calls `sub_1800(1, 4)` - which I don't yet know the purpose of - and finally enters the main state-machine loop, beginning with STATE_21F4.
